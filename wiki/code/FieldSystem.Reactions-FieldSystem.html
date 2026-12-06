@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-depth="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COLLAPSE MACHINE 2D Wiki - FieldSystem</title>
+<meta property="og:site_name" content="COLLAPSE MACHINE 2D Wiki">
+<meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - FieldSystem">
+<meta property="og:image" content="../logo.png">
+<link rel="icon" href="../logo.png">
+<link rel="stylesheet" href="../wiki.css?v=20261206194650">
+<script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
+<script>
+(function () {
+  var build = "20261206194650";
+  var depth = +document.documentElement.getAttribute("data-depth") || 0;
+  var pre = "";
+  for (var i = 0; i < depth; i++) pre += "../";
+  fetch(pre + "version.txt", { cache: "no-store" }).then(function (r) { return r.text(); }).then(function (t) {
+    t = (t || "").trim();
+    if (!t || t === build) return;
+    try {
+      if (sessionStorage.getItem("wiki-bust") === t) return;
+      sessionStorage.setItem("wiki-bust", t);
+    } catch (e) {}
+    var u = new URL(location.href);
+    u.searchParams.set("v", t);
+    location.replace(u.toString());
+  }).catch(function () {});
+})();
+</script>
+</head>
+<body>
+<header class="top">
+  <form role="search" autocomplete="off">
+    <input id="q" type="search" placeholder="Search" aria-label="Search">
+    <ul class="hits"></ul>
+  </form>
+  <select id="lang" aria-label="Language">
+    <option value="en">EN</option>
+    <option value="ru">RU</option>
+  </select>
+</header>
+<aside class="rail">
+  <a class="brand" href="../index.html"><img src="../logo.png" alt="COLLAPSE MACHINE 2D"><span class="sitename"><span class="en">Wiki</span><span class="ru">Вики</span></span></a>
+  <p><span class="en">Game</span><span class="ru">Игра</span></p><nav><a class="" href="../index.html"><span class="en">Manual</span><span class="ru">Справочник</span></a><a class="" href="../factions/index.html"><span class="en">Factions</span><span class="ru">Фракции</span></a><a class="" href="../lessons/index.html"><span class="en">Lessons</span><span class="ru">Уроки</span></a><a class="" href="../status/index.html"><span class="en">Statuses</span><span class="ru">Состояния</span></a><a class="" href="../affixes/index.html"><span class="en">Affixes</span><span class="ru">Аффиксы</span></a><a class="" href="../catalog/pawns.html"><span class="en">Pawns</span><span class="ru">Персонажи</span></a><a class="" href="../catalog/weapons.html"><span class="en">Weapons</span><span class="ru">Оружие</span></a><a class="" href="../catalog/modules.html"><span class="en">Equipment</span><span class="ru">Снаряжение</span></a><a class="" href="../catalog/trucks.html"><span class="en">Trucks</span><span class="ru">Грузовики</span></a><a class="" href="../catalog/traits.html"><span class="en">Traits</span><span class="ru">Черты</span></a><a class="" href="../catalog/dialogs.html"><span class="en">Dialogs</span><span class="ru">Диалоги</span></a><a class="" href="../catalog/quests.html"><span class="en">Quests</span><span class="ru">Задания</span></a></nav><div class="devonly"><p><span class="en">Data</span><span class="ru">Данные</span></p><nav><a class="" href="../catalog/tiles.html"><span class="en">Tiles</span><span class="ru">Плитки</span></a><a class="" href="../catalog/doors.html"><span class="en">Doors</span><span class="ru">Двери</span></a><a class="" href="../catalog/wheels.html"><span class="en">Wheels</span><span class="ru">Колёса</span></a><a class="" href="../catalog/slots.html"><span class="en">Slots</span><span class="ru">Слоты</span></a><a class="" href="../catalog/config.html"><span class="en">Config</span><span class="ru">Мир</span></a><a class="" href="../catalog/galaxy.html"><span class="en">galaxy</span><span class="ru">galaxy</span></a><a class="" href="../catalog/music.html"><span class="en">music</span><span class="ru">music</span></a><a class="" href="../catalog/sprites.html"><span class="en">Sprites</span><span class="ru">Спрайты</span></a><a class="" href="../catalog/variants.html"><span class="en">variants</span><span class="ru">variants</span></a></nav><p><span class="en">Mechanics</span><span class="ru">Механика</span></p><nav><a class="on" href="../code/index.html"><span class="en">Mechanics</span><span class="ru">Механика</span></a></nav></div>
+</aside>
+<main class="sheet">
+  <p class="crumb"><a href="../index.html"><span class="en">Manual</span><span class="ru">Справочник</span></a> / <span class="en">Mechanics</span><span class="ru">Механика</span></p>
+  <h1 id="fieldsystem">FieldSystem<a class="hlink" href="#fieldsystem" aria-label="Link to this section" data-done-en="Link copied" data-done-ru="Ссылка скопирована">#</a></h1>
+  <p class="path">src/DustConvoy.Sim/Systems/FieldSystem.Reactions.cs</p><h2 id="constants"><span class="en">Constants</span><span class="ru">Константы</span><a class="hlink" href="#constants" aria-label="Link to this section" data-done-en="Link copied" data-done-ru="Ссылка скопирована">#</a></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>WetAt</code></td><td>FieldGrid.Full / 8</td><td>Water this deep in a cell counts as wet: it carries charge and freezes solid.</td></tr><tr><td><code>IceSlows</code></td><td>FieldGrid.Full / 2</td><td>Ice this thick slows a body walking on it (thinner frost only shows).</td></tr><tr><td><code>IceMelt</code></td><td>40</td><td>Ice lost to melting per step: this share out of 4096 plus IceMeltBase. A frozen puddle stays slippery for about fifteen seconds and is water again in about twenty-five.</td></tr><tr><td><code>IceMeltBase</code></td><td>8</td><td>Ice lost to melting per step: this share out of 4096 plus IceMeltBase. A frozen puddle stays slippery for about fifteen seconds and is water again in about twenty-five.</td></tr><tr><td><code>ChargeDose</code></td><td>FieldGrid.Full * 2</td><td>Charge a shock puts in each wet cell it reaches.</td></tr><tr><td><code>StunAt</code></td><td>FieldGrid.Full / 4</td><td>Charge this strong stops a body (a stun refreshed on every hurt pass while it stands in it).</td></tr><tr><td><code>AndroidShock</code></td><td>1.5f</td><td>Androids take this much more from charged water, and stay stopped longer.</td></tr><tr><td><code>ShockReach</code></td><td>9f</td><td>How far one shock runs through water, and how far a cryo round freezes round where it lands.</td></tr><tr><td><code>CryoHitReach</code></td><td>0.9f</td><td>How far one shock runs through water, and how far a cryo round freezes round where it lands.</td></tr><tr><td><code>Frost</code></td><td>WetAt * 7 / 8</td><td>Thin frost a cold burst leaves on dry ground. It stays under WetAt, so melted frost is a damp patch that carries no charge, and frost on frost never piles up.</td></tr><tr><td><code>StunHuman</code></td><td>0.5f</td><td>A stop from charged water lasts this long; after it the body cannot be stopped again until the guard runs out, so a steady arc into a pond does not hold anyone forever.</td></tr><tr><td><code>StunAndroid</code></td><td>0.9f</td><td>A stop from charged water lasts this long; after it the body cannot be stopped again until the guard runs out, so a steady arc into a pond does not hold anyone forever.</td></tr><tr><td><code>StunGuard</code></td><td>1.2f</td><td>A stop from charged water lasts this long; after it the body cannot be stopped again until the guard runs out, so a steady arc into a pond does not hold anyone forever.</td></tr><tr><td><code>Recharged</code></td><td>ChargeDose / 2</td><td>A shock that lands where the water still holds this much charge does nothing: the whole puddle was charged moments ago, so it is not walked again.</td></tr><tr><td><code>FloodEvict</code></td><td>FieldGrid.Full * 8L</td><td>At the chunk cap a shock or a freeze opens a chunk only by evicting one weaker than this.</td></tr><tr><td><code>RainWater</code></td><td>FieldGrid.Full / 8</td><td>Water rain adds per step to a burning cell in the open.</td></tr><tr><td><code>WashFuel</code></td><td>4</td><td>Water washes away this many times its own amount of fuel, and puts out this many times its own amount of heat, each step: a hose beats a fuel fire.</td></tr><tr><td><code>Quench</code></td><td>4</td><td>Water washes away this many times its own amount of fuel, and puts out this many times its own amount of heat, each step: a hose beats a fuel fire.</td></tr><tr><td><code>AcidEats</code></td><td>64</td><td>Acid turns this share (out of 256) of its own amount of the water it lies in into acid each step.</td></tr></table>
+  <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Dev</span><span class="ru">Разработка</span></label></footer>
+</main>
+<script src="../search.js?v=20261206194650"></script>
+</body>
+</html>
