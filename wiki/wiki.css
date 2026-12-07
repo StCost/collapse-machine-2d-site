@@ -373,6 +373,7 @@ details.tech summary, .letters a { color: var(--sand); }
 
 @media (max-width: 860px) {
   body { grid-template-columns: minmax(0, 1fr); font-size: 16px; }
+  table.fields, .sheet > table { display: block; overflow-x: auto; }   /* wide tables scroll inside the page instead of pushing it sideways */
   .top { padding: 8px 10px; gap: 8px; }
   .top form { flex: 1 1 0; min-width: 0; }
   .top input { width: 100%; }

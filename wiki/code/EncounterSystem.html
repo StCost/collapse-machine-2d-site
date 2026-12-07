@@ -4,15 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>COLLAPSE MACHINE 2D Wiki - EncounterSystem</title>
+<meta name="description" content="COLLAPSE MACHINE 2D Wiki - EncounterSystem">
+<link rel="canonical" href="https://cm2d.dreamingsaints.com/wiki/code/EncounterSystem">
+<meta property="og:url" content="https://cm2d.dreamingsaints.com/wiki/code/EncounterSystem">
+<meta property="og:type" content="website">
+<meta property="og:description" content="COLLAPSE MACHINE 2D Wiki - EncounterSystem">
+<meta name="twitter:card" content="summary">
 <meta property="og:site_name" content="COLLAPSE MACHINE 2D Wiki">
 <meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - EncounterSystem">
-<meta property="og:image" content="../logo.png">
+<meta property="og:image" content="https://cm2d.dreamingsaints.com/wiki/logo.png">
 <link rel="icon" href="../logo.png">
-<link rel="stylesheet" href="../wiki.css?v=20261206224932">
+<link rel="stylesheet" href="../wiki.css?v=20261207163657">
 <script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
 <script>
 (function () {
-  var build = "20261206224932";
+  var build = "20261207163657";
   var depth = +document.documentElement.getAttribute("data-depth") || 0;
   var pre = "";
   for (var i = 0; i < depth; i++) pre += "../";
@@ -51,6 +57,6 @@
   <p class="path">src/DustConvoy.Sim/Systems/EncounterSystem.cs</p><h2 id="constants"><span class="en">Constants</span><span class="ru">Константы</span><a class="hlink" href="#constants" aria-label="Link to this section" data-done-en="Link copied" data-done-ru="Ссылка скопирована">#</a></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>SmallWake</code></td><td>130f</td><td>How close an anchor has to be before a seeded scene is stood up.</td></tr><tr><td><code>SpawnClearance</code></td><td>28f</td><td>Metres past the edge of every screen. A scene closer than this is already in view, so it is not stood up.</td></tr><tr><td><code>SmallStartClear</code></td><td>160f</td><td>Nothing is stood up this close to where the run opened. The start camp stays a camp.</td></tr><tr><td><code>SmallPhase</code></td><td>15</td><td>Stands up seeded scenes near the convoy. One per chunk, from the world seed, so a reload does not grow a second group on the same ground. No location, no roof, and never on a building&#x27;s footprint. Tick (mod 30) the roadside scenes are looked for on: away from the building wake on tick 0.</td></tr><tr><td><code>SmallPerPass</code></td><td>1</td><td>Roadside scenes stood up in one pass. Each one is a truck and its people: a few milliseconds on the Deck.</td></tr><tr><td><code>DerelictKind</code></td><td>6</td><td>Scene kind of a derelict: never rolled by the six-way pick, only by DerelictRoll.</td></tr><tr><td><code>DerelictModuleChance</code></td><td>0.12f</td><td>Chance each slot of a derelict still holds a module (a stranger&#x27;s truck rolls an extra one at 0.3).</td></tr><tr><td><code>DerelictAwfulShare</code></td><td>0.8f</td><td>Share of a derelict&#x27;s modules that are awful; the rest are poor. Never better.</td></tr><tr><td><code>DerelictFrameMin</code></td><td>0.25f</td><td>How much of the wreck frame is still there: the rest is repair work before it drives.</td></tr><tr><td><code>DerelictFrameMax</code></td><td>0.45f</td><td>How much of the wreck frame is still there: the rest is repair work before it drives.</td></tr><tr><td><code>DerelictGemsMin</code></td><td>2f</td><td>Gems left in a can on the derelict&#x27;s floor.</td></tr><tr><td><code>DerelictGemsMax</code></td><td>6f</td><td>Gems left in a can on the derelict&#x27;s floor.</td></tr><tr><td><code>MilitiaPawn</code></td><td><a href="../entry/pawn_military"><span class="en">Soldier</span><span class="ru">Солдат</span></a></td><td></td></tr></table>
   <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Dev</span><span class="ru">Разработка</span></label></footer>
 </main>
-<script src="../search.js?v=20261206224932"></script>
+<script src="../search.js?v=20261207163657"></script>
 </body>
 </html>
