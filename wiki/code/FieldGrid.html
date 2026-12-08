@@ -14,11 +14,11 @@
 <meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - FieldGrid">
 <meta property="og:image" content="https://cm2d.dreamingsaints.com/wiki/logo.png">
 <link rel="icon" href="../logo.png">
-<link rel="stylesheet" href="../wiki.css?v=20261208231141">
+<link rel="stylesheet" href="../wiki.css?v=20261208233446">
 <script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
 <script>
 (function () {
-  var build = "20261208231141";
+  var build = "20261208233446";
   var depth = +document.documentElement.getAttribute("data-depth") || 0;
   var pre = "";
   for (var i = 0; i < depth; i++) pre += "../";
@@ -57,6 +57,6 @@
   <p class="path">src/DustConvoy.Sim/World/FieldGrid.cs</p><h2 id="constants"><span class="en">Constants</span><span class="ru">Константы</span><a class="hlink" href="#constants" aria-label="Link to this section" data-done-en="Link copied" data-done-ru="Ссылка скопирована">#</a></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>Side</code></td><td>32</td><td></td></tr><tr><td><code>Cells</code></td><td>Side * Side</td><td></td></tr><tr><td><code>CellM</code></td><td>0.5f</td><td></td></tr><tr><td><code>ChunkM</code></td><td>Side * CellM</td><td></td></tr><tr><td><code>Mats</code></td><td>11</td><td></td></tr><tr><td><code>Full</code></td><td>4096</td><td></td></tr><tr><td><code>MaxValue</code></td><td>ushort.MaxValue</td><td></td></tr><tr><td><code>MaxChunks</code></td><td>64</td><td></td></tr><tr><td><code>Solid</code></td><td>1</td><td>Wall byte: a wall or rock, nothing enters.</td></tr><tr><td><code>Door</code></td><td>2</td><td>Wall byte: inside a door box, re-read every step (open passes, shut blocks).</td></tr><tr><td><code>Roof</code></td><td>4</td><td>Wall byte: under a roof or on an upper floor. Gas lingers; in the open it thins and drifts.</td></tr><tr><td><code>Protect</code></td><td>50</td><td>Five seconds of field steps. Without it a fire at the cap evicts a chunk, grows into the gap the next step, evicts again, and reads the walls of a new chunk every step.</td></tr><tr><td><code>DiscMax</code></td><td>41</td><td>Scratch for one step or one emission, kept per grid so worlds on different threads never share it.</td></tr></table>
   <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Dev</span><span class="ru">Разработка</span></label></footer>
 </main>
-<script src="../search.js?v=20261208231141"></script>
+<script src="../search.js?v=20261208233446"></script>
 </body>
 </html>
