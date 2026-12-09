@@ -227,7 +227,7 @@ h3.group { margin: 14px 18px 0; font-size: 12px; }
 .fac-mem.is-sprite img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
 .fac-mem:hover { border-color: var(--brand); transform: translate(-50%, -50%) scale(1.18); z-index: 8; }
 .fac-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; margin: 0 18px 18px; }
-.fac-card { border: 1px solid rgba(255,128,0,0.35); background: rgba(0,0,0,0.28); padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+.fac-card { min-width: 0; border: 1px solid rgba(255,128,0,0.35); background: rgba(0,0,0,0.28); padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
 .fac-card h3 { margin: 0; display: flex; align-items: center; gap: 8px; font: 700 15px var(--mono); letter-spacing: 0.8px; text-transform: uppercase; color: var(--brand); }
 .fac-card h3 img { width: 32px; height: 32px; object-fit: contain; image-rendering: pixelated; }
 .fac-look { border-top: 1px solid rgba(255,128,0,0.2); padding-top: 6px; overflow-wrap: anywhere; }
@@ -237,7 +237,7 @@ h3.group { margin: 14px 18px 0; font-size: 12px; }
 .fac-look p, .fac-look li { font-size: 13px; line-height: 1.4; color: var(--bone); margin: 0 0 4px; }
 .fac-look ul { margin: 0 0 4px; padding-left: 18px; }
 .fac-kit { width: 100%; border-collapse: collapse; font-size: 12px; table-layout: fixed; }
-.fac-card .fac-kit th, .fac-card .fac-kit td { font: 12px/1.35 var(--mono); letter-spacing: 0; text-transform: none; border: 1px solid rgba(255,128,0,0.2); padding: 3px 5px; vertical-align: top; text-align: left; overflow-wrap: anywhere; }
+.fac-card .fac-kit th, .fac-card .fac-kit td { width: auto; white-space: normal; word-break: break-word; font: 12px/1.35 var(--mono); letter-spacing: 0; text-transform: none; border: 1px solid rgba(255,128,0,0.2); padding: 3px 5px; vertical-align: top; text-align: left; overflow-wrap: anywhere; }
 .fac-card p { margin: 0; font-size: 13.5px; color: var(--bone); line-height: 1.4; }
 .fac-roster { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
 .fac-chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 7px 3px 3px; border: 1px solid rgba(255,128,0,0.35); background: rgba(0,0,0,0.4); color: var(--bone); text-decoration: none; font-size: 12.5px; }

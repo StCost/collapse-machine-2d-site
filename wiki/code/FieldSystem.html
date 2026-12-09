@@ -14,11 +14,11 @@
 <meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - FieldSystem">
 <meta property="og:image" content="https://cm2d.dreamingsaints.com/wiki/og.png">
 <link rel="icon" href="../logo.png">
-<link rel="stylesheet" href="../wiki.css?v=20261209224852">
+<link rel="stylesheet" href="../wiki.css?v=20261209230029">
 <script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
 <script>
 (function () {
-  var build = "20261209224852";
+  var build = "20261209230029";
   var depth = +document.documentElement.getAttribute("data-depth") || 0;
   var pre = "";
   for (var i = 0; i < depth; i++) pre += "../";
@@ -57,6 +57,6 @@
   <p class="path">src/DustConvoy.Sim/Systems/FieldSystem.cs</p><h2 id="constants"><span class="en">Constants</span><span class="ru">Константы</span><a class="hlink" href="#constants" aria-label="Link to this section" data-done-en="Link copied" data-done-ru="Ссылка скопирована">#</a></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>Cut</code></td><td>6</td><td>Below this a cell is cleared.</td></tr><tr><td><code>IgniteAt</code></td><td>FieldGrid.Full / 2</td><td>A burning cell this hot lights a fuelled neighbour.</td></tr><tr><td><code>FireMax</code></td><td>FieldGrid.Full * 2</td><td></td></tr><tr><td><code>BurnBase</code></td><td>4</td><td>Fuel a burning cell eats per step: a base plus its heat over 2^BurnShift, so a full fire eats a two-grenade puddle in about ten seconds and then dies.</td></tr><tr><td><code>BurnShift</code></td><td>7</td><td>Fuel a burning cell eats per step: a base plus its heat over 2^BurnShift, so a full fire eats a two-grenade puddle in about ten seconds and then dies.</td></tr><tr><td><code>Smother</code></td><td>FieldGrid.Full / 16</td><td>Foam this thick on fuel stops it catching from a burning neighbour.</td></tr><tr><td><code>GasCatch</code></td><td>FieldGrid.Full / 8</td><td>Gas this thick catches from a burning neighbour.</td></tr><tr><td><code>GasBurn</code></td><td>256</td><td>Gas a burning cell eats per step on top of half its heat: a cloud burns off in a few steps.</td></tr><tr><td><code>GrowAt</code></td><td>48</td><td>Gas over this on an edge cell opens the chunk next door.</td></tr><tr><td><code>HurtEvery</code></td><td>0.4f</td><td></td></tr><tr><td><code>GrowBudget</code></td><td>2</td><td>New chunks a step may grow into. Each one reads its walls; a big fire spreads its cost over steps.</td></tr><tr><td><code>FireWear</code></td><td>6</td><td>Wear a burning cell adds to a weak wall next to it per step; a wall gives way at 255 (about 4 s).</td></tr><tr><td><code>AcidWear</code></td><td>3</td><td>Wear acid adds per step to a wall of armour 0 or 1 (about 8 s).</td></tr><tr><td><code>AcidBites</code></td><td>FieldGrid.Full / 4</td><td>Acid this thick against a wall eats it.</td></tr><tr><td><code>SightBlock</code></td><td>FieldGrid.Full * 3</td><td>Smoke a line of sight may cross before it is cut: about one and a half metres of thick smoke.</td></tr></table>
   <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Dev</span><span class="ru">Разработка</span></label></footer>
 </main>
-<script src="../search.js?v=20261209224852"></script>
+<script src="../search.js?v=20261209230029"></script>
 </body>
 </html>
