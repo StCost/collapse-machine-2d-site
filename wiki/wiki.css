@@ -391,6 +391,9 @@ details.tech summary, .letters a { color: var(--sand); }
   h1::before { width: 10px; }
   .crumb, .sheet > .lead, .sheet > h2, .sheet > ul.plain { margin-left: 14px; margin-right: 14px; }
   .crumb { margin: 0; padding: 8px 14px; }
+  /* tap targets: bigger hit areas without moving the layout */
+  .crumb a, .sheet a:not(.cat) { padding: 7px 2px; }
+  .hlink { padding: 12px 14px; margin: -12px -14px -12px 0.2em; }
   .article { padding: 14px 14px 8px; }
   .sheet > table { margin-left: 14px; margin-right: 14px; width: calc(100% - 28px); }
   .index, .home-grid { margin: 0 14px 14px; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
