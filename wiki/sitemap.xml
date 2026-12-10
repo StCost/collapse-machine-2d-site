@@ -401,7 +401,6 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x1_t3_a</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x1_t3_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x1_t4_a</loc></url>
-  <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x1_t4_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x2_t1_a</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x2_t1_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x2_t2_a</loc></url>
@@ -409,7 +408,6 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x2_t3_a</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x2_t3_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x2_t4_a</loc></url>
-  <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_1x2_t4_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x2_t1_a</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x2_t1_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x2_t2_a</loc></url>
@@ -417,7 +415,6 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x2_t3_a</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x2_t3_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x2_t4_a</loc></url>
-  <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x2_t4_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x4_t1_a</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x4_t1_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x4_t2_a</loc></url>
@@ -425,7 +422,6 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x4_t3_a</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x4_t3_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x4_t4_a</loc></url>
-  <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crate_2x4_t4_b</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crowbar</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/cryo_sprayer</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/crystal_dagger</loc></url>
@@ -885,7 +881,16 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/warren</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/wheel_heavy</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/wheel_tread</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/animal</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/elders</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/hostile</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/insect</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/militia</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/morpha</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/mutant</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/neutral</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/order</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/adventure</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/context</loc></url>
@@ -904,6 +909,12 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/vehicle</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/weather</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/wish</loc></url>
-  <url><loc>https://cm2d.dreamingsaints.com/wiki/look/</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/status/</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/styleguide/characters</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/styleguide/</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/styleguide/pixel-art</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/styleguide/portraits</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/styleguide/sprites</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/styleguide/world</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/styleguide/writing</loc></url>
 </urlset>
