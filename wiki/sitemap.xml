@@ -35,6 +35,7 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/BakeCache</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/BarrelSystem</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/Barter</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/code/BenchDrive</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/BiomePool</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/Biomes</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/BlastMask</loc></url>
@@ -71,6 +72,7 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/DevSpawnSystem</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/DiagCloud</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/DialogLinks</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/code/DialogPortrait</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/DialogState</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/DialogSystem-DialogSystem</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/DialogSystem</loc></url>
@@ -104,6 +106,7 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/Galaxy</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/GalaxyFrame</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/GalaxyMapScene</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/code/GcBudget</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/GearSystem-GearSystem</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/GearSystem.Effects-GearSystem</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/GearSystem</loc></url>
@@ -141,6 +144,7 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/LaserTurretScene</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/LaunchSequenceScene</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/LeadNav</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/code/LessonSignals</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/LightingSystem</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/LightningEnergy</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/code/LinkKind</loc></url>
@@ -821,6 +825,8 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/smg_silenced</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/smoke_shell</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/spawner_nest</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/spawner_nest_beast</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/spawner_nest_robot</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/spear_throw</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/spray_clean</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/entry/squeamish</loc></url>
@@ -892,12 +898,12 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/neutral</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/factions/order</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/</loc></url>
-  <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/adventure</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/context</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/crew</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/discover</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/drop</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/energy</loc></url>
+  <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/glass</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/globe</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/inventory</loc></url>
@@ -908,7 +914,6 @@
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/travel</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/vehicle</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/weather</loc></url>
-  <url><loc>https://cm2d.dreamingsaints.com/wiki/lessons/wish</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/status/</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/styleguide/characters</loc></url>
   <url><loc>https://cm2d.dreamingsaints.com/wiki/styleguide/</loc></url>
